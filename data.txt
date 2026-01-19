@@ -1,0 +1,13 @@
+date,source,auteur,texte,url
+2026-01-02,ForumLibre,user42,"C'EST URGENT !!! On nous cache la vérité, réveillez-vous avant qu'il ne soit trop tard !!!",https://example.com/1
+2026-01-02,ForumLibre,user17,"Les experts officiels confirment que tout le monde nous ment depuis des années.",https://example.com/2
+2026-01-03,ReseauSocialX,patriot33,"Eux contre nous. Les traîtres détruisent notre pays et personne ne réagit.",https://example.com/3
+2026-01-03,ReseauSocialX,news_watch,"Une catastrophe arrive si on ne partage pas ce message maintenant.",https://example.com/4
+2026-01-04,BlogOpinion,libre_penseur,"On va tous y passer, c’est évident, ouvrez les yeux !!!",https://example.com/5
+2026-01-04,BlogOpinion,data_analyst,"Analyse des chiffres publiés cette semaine sur l'évolution économique.",https://example.com/6
+2026-01-05,MediaOnline,journaliste1,"Le rapport officiel présente plusieurs scénarios possibles pour l'année à venir.",https://example.com/7
+2026-01-05,ForumLibre,user88,"Tout le monde sait que cette information est fausse, mais les médias continuent.",https://example.com/8
+2026-01-06,ReseauSocialX,colereux,"BANDE D'IDIOTS !!! VOUS NE COMPRENEZ RIEN !!!",https://example.com/9
+2026-01-06,ReseauSocialX,calme_user,"Je ne suis pas d'accord avec cette analyse, voici des sources alternatives.",https://example.com/10
+2026-01-06,BlogOpinion,verite_cachee,"Dernière chance avant l'effondrement total, partagez massivement.",https://example.com/11
+2026-01-07,MediaOnline,journaliste2,"Le débat public reste divisé sur cette question sensible.",https://example.com/12
